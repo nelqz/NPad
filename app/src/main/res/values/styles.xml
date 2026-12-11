@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base style must stay valid at minSdk 21. API 23 / 27 attributes
+         (windowLightStatusBar / windowLightNavigationBar) live in
+         values-v23 and values-v27 instead of being silently ignored here. -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/np_black</item>
+        <item name="android:statusBarColor">@color/np_black</item>
+        <item name="android:navigationBarColor">@color/np_black</item>
+        <item name="android:colorAccent">@color/np_white</item>
+        <item name="android:textColorPrimary">@color/np_white</item>
+        <item name="android:textColorSecondary">@color/np_text_secondary</item>
+        <item name="android:textColorHint">@color/np_text_hint</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

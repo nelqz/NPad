@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Monochrome layer for Android 13+ themed icons. The system tints this
+  drawable with a single color and uses its alpha shape, so it is the same
+  minimalist paper sheet as the foreground, drawn as a single-color outline
+  (slightly bolder so it survives tinting at small sizes).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#000000"
+        android:strokeWidth="4.5"
+        android:strokeLineJoin="round"
+        android:pathData="M43,31 H61 L71,41 V71 Q71,77 65,77 H43 Q37,77 37,71 V37 Q37,31 43,31 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#000000"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:pathData="M61,31 V41 H71" />
+</vector>

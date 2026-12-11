@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Full-bleed legacy version of the app icon: pure-black background with the
+  same minimalist black paper sheet (thin white outline, folded corner) as
+  the adaptive foreground. The manifest points at the adaptive
+  @mipmap/ic_launcher on Android 8.0+; this drawable remains as the
+  plain-drawable fallback.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#000000"
+        android:pathData="M0,0 H108 V108 H0 Z" />
+    <!-- Paper sheet: top-right corner cut away for the fold -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:pathData="M43,31 H61 L71,41 V71 Q71,77 65,77 H43 Q37,77 37,71 V37 Q37,31 43,31 Z" />
+    <!-- Folded corner -->
+    <path
+        android:fillColor="#1C1C1C"
+        android:pathData="M61,31 L71,41 H61 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineJoin="round"
+        android:pathData="M61,31 V41 H71" />
+</vector>

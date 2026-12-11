@@ -1,0 +1,42 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+*/build/
+app/build/
+bin/
+gen/
+out/
+
+# Built artifacts
+*.apk
+*.aab
+*.dex
+*.class
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine / SDK configuration and signing material
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# AIDE+ generated files
+app/build/bin/
+bin/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and editor backups
+*.log
+*.bak
+*~

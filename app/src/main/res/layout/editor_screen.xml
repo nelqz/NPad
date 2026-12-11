@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/editorScreen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/np_black"
+    android:orientation="vertical"
+    android:visibility="gone"
+    android:paddingTop="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp">
+
+        <ImageButton
+            android:id="@+id/backBtn"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:background="@drawable/bg_icon_button"
+            android:src="@drawable/ic_back"
+            android:scaleType="center"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:id="@+id/editorHeadingTv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginLeft="14dp"
+            android:text="@string/new_note"
+            android:textColor="@color/np_white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/deleteBtn"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:src="@drawable/ic_delete"
+            android:scaleType="center"
+            android:background="@drawable/bg_icon_button"
+            android:contentDescription="Delete note"
+            android:visibility="gone" />
+
+        <ImageButton
+            android:id="@+id/saveBtn"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginLeft="10dp"
+            android:background="@drawable/bg_fab"
+            android:src="@drawable/ic_check_black"
+            android:scaleType="center"
+            android:contentDescription="Save note" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/titleEt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="22dp"
+        android:background="@null"
+        android:hint="@string/title_hint"
+        android:textColor="@color/np_white"
+        android:textColorHint="@color/np_text_hint"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:singleLine="true"
+        android:imeOptions="actionNext" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="14dp"
+        android:background="@color/np_stroke" />
+
+    <EditText
+        android:id="@+id/bodyEt"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:background="@null"
+        android:gravity="top"
+        android:hint="@string/body_hint"
+        android:textColor="@color/np_white"
+        android:textColorHint="@color/np_text_hint"
+        android:textSize="17sp"
+        android:lineSpacingMultiplier="1.25"
+        android:inputType="textMultiLine|textCapSentences"
+        android:scrollbars="vertical" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/np_stroke" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp">
+
+        <TextView
+            android:id="@+id/wordCountTv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="0 words"
+            android:textColor="@color/np_text_hint"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/savedTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/np_text_secondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+</LinearLayout>

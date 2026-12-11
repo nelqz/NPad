@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="np_black">#000000</color>
+    <color name="np_surface">#141414</color>
+    <color name="np_surface2">#1C1C1C</color>
+    <color name="np_stroke">#262626</color>
+    <color name="np_white">#FFFFFF</color>
+    <color name="np_text_secondary">#9A9A9A</color>
+    <color name="np_text_hint">#5C5C5C</color>
+    <color name="np_danger">#FF5A5A</color>
+    <color name="np_dim">#66000000</color>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive-icon foreground on a 108x108 canvas: just a minimalist sheet of
+  paper — black interior (transparent here, so the black adaptive background
+  shows through) defined by a thin white outline, with a folded top-right
+  corner. No lettering, no writing lines. Stays inside the 66dp safe zone
+  so no launcher mask can crop it.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Paper sheet: top-right corner cut away for the fold -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:pathData="M43,31 H61 L71,41 V71 Q71,77 65,77 H43 Q37,77 37,71 V37 Q37,31 43,31 Z" />
+    <!-- Folded corner -->
+    <path
+        android:fillColor="#1C1C1C"
+        android:pathData="M61,31 L71,41 H61 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineJoin="round"
+        android:pathData="M61,31 V41 H71" />
+</vector>

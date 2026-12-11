@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NPad</string>
+    <string name="search_hint">Search notes</string>
+    <string name="title_hint">Title</string>
+    <string name="body_hint">Start writing…</string>
+    <string name="new_note">New note</string>
+    <string name="edit_note">Edit note</string>
+    <string name="untitled">Untitled</string>
+    <string name="empty_note">Empty note</string>
+    <string name="delete_title">Delete this note?</string>
+    <string name="delete_message">This note will be permanently removed.</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="empty_title">No notes yet</string>
+    <string name="empty_body">Tap + to write your first note.</string>
+    <string name="no_results_title">Nothing found</string>
+    <string name="no_results_body">No notes match your search.</string>
+</resources>
